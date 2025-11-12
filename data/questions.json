@@ -1,0 +1,17 @@
+[
+  {
+    "question": "Who invented Java Programming?",
+    "options": ["James Gosling", "Dennis Ritchie", "Bjarne Stroustrup", "Guido van Rossum"],
+    "correct": 0
+  },
+  {
+    "question": "Which keyword is used to create a subclass in Java?",
+    "options": ["extends", "implements", "super", "inherits"],
+    "correct": 0
+  },
+  {
+    "question": "Which method is the entry point of a Java program?",
+    "options": ["start()", "main()", "run()", "execute()"],
+    "correct": 1
+  }
+]
